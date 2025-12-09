@@ -1,0 +1,283 @@
+PROMPT START
+Goal:
+Build a fully-custom, animated personal portfolio website using Next.js (TypeScript) + Three.js + Barba.js with a Gen-Z dark rave theme. The site must feel high-energy, neon-dark, glitchy, futuristic, smooth, and visually unique — no generic template code.
+
+Tech Requirements
+
+
+Framework: Next.js 14+ (App Router)
+
+
+Language: TypeScript
+
+
+Styling: TailwindCSS (custom theme overrides)
+
+
+Animations:
+
+
+Three.js for hero section 3D scene (particles, neon wireframe shapes, or shader-based rave visuals)
+
+
+GSAP + Barba.js for page transitions, smooth scrolling, and micro-interactions
+
+
+Locomotive Scroll (optional but preferred)
+
+
+
+
+Architecture:
+
+
+Clean folder structure
+
+
+Component-based animation logic
+
+
+Reusable UI components
+
+
+Layout transitions using Barba.js
+
+
+Mobile-first but optimized for large screens
+
+
+
+
+SEO + Performance: follow Next best practices
+
+
+
+Site Structure
+1. Landing / Hero
+
+
+Full-screen Three.js animation
+
+
+Neon-rave particle field or shader glitch effect
+
+
+Dynamic Gen-Z typography
+
+
+Animated intro text:
+
+
+Name
+
+
+Role (e.g., “Creative Developer”)
+
+
+One-line personal statement
+
+
+
+
+A floating CTA button with hover distortion
+
+
+2. About Section
+
+
+Animated photo with RGB-shift hover
+
+
+Brief bio (placeholder text)
+
+
+Skills grid with animated icons
+
+
+Smooth fade-in scroll reveals
+
+
+3. Experience Section
+
+
+Timeline layout
+
+
+Each item animates in with GSAP slide + neon glow
+
+
+Optional Three.js background plane subtly animated
+
+
+4. Projects Section
+
+
+Masonry or grid layout
+
+
+Hover 3D tilt effect
+
+
+Each project opens a custom modal or a dedicated animated route
+
+
+Include placeholder project data
+
+
+Optionally embed Three.js previews
+
+
+5. Contact Section
+
+
+Neon rave form elements
+
+
+Glitch hover states
+
+
+Custom GSAP stagger animation
+
+
+Social links with animated icons
+
+
+6. Global Elements
+
+
+Custom cursor (neon circle / distortion)
+
+
+Smooth scrolling
+
+
+Page transitions using Barba.js:
+
+
+glitch transition
+
+
+neon wipe
+
+
+fade-through-black with noise
+
+
+
+
+
+Design Requirements
+
+
+Theme: Gen-Z dark rave
+
+
+Colors: #0A0A0A, #050505, neon pink (#FF00FF), neon cyan (#00FFFF), electric purple (#9D00FF)
+
+
+Gradients + grain textures
+
+
+Glitch overlays
+
+
+
+
+Typography:
+
+
+Main: bold futuristic sans-serif
+
+
+Secondary: monospace glitch font
+
+
+
+
+Components must be sleek & minimal but high-animation
+
+
+Avoid generic UI — make everything uniquely styled
+
+
+
+Animation Requirements
+
+
+Smooth GSAP scroll-based reveals
+
+
+Custom Three.js scene in Hero
+
+
+Barba.js transitions between pages
+
+
+Magnetic buttons
+
+
+RGB shift hover effects
+
+
+Custom mouse follower cursor
+
+
+
+What to Generate
+
+
+Full project structure
+
+
+Complete working code for all pages + components
+
+
+Three.js scene code (rave particles, glitch shader, or neon wireframe shape)
+
+
+Barba.js setup compatible with Next.js routing
+
+
+Tailwind config with extended neon rave palette + custom fonts
+
+
+Basic placeholder content (I will replace later)
+
+
+Usage instructions (minimal, only what’s needed)
+
+
+
+Quality Expectations
+
+
+No boilerplate garbage
+
+
+No unnecessary comments
+
+
+No generic UI
+
+
+Clean, modular, production-ready code
+
+
+Modern best practices
+
+
+Fully typed
+
+
+Every feature must be implemented — do not output stubs
+
+
+
+PROMPT END
+
+If you want, I can also generate:
+✅ A ready-to-paste project folder structure
+✅ Custom shaders for the rave effect
+✅ A design moodboard
+✅ Example personal content to replace later
+Just tell me.
