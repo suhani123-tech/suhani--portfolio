@@ -36,7 +36,7 @@ export default function Contact() {
           </div>
           
           <div className="font-mono text-sm text-muted-foreground">
-            <p>EMAIL: HELLO@ALEXANDER.X</p>
+            <p>EMAIL: HELLO@SUHANI.KUMARI</p>
             <p>PHONE: +1 (555) 000-0000</p>
           </div>
         </div>

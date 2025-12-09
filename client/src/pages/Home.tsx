@@ -24,9 +24,9 @@ export default function Home() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-6xl md:text-9xl font-display font-black text-transparent bg-clip-text bg-gradient-to-r from-white via-neon-pink to-neon-purple mb-8 glitch-text"
-          data-text="ALEXANDER_X"
+          data-text="SUHANI_KUMARI"
         >
-          ALEXANDER_X
+          SUHANI_KUMARI
         </motion.h1>
 
         <motion.p 
